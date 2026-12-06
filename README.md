@@ -8,9 +8,17 @@ package main
 
 import "fmt"
 
+const motto = "sleep more, code less"
+
+type Profile struct {
+	Name string
+	Site string
+}
+
 func main() {
-	fmt.Println("velubby")
-	fmt.Println("velubby.my.id")
-	fmt.Println("sleep more, code less")
+	p := Profile{Name: "velubby", Site: "velubby.my.id"}
+	fmt.Println(p.Name)
+	fmt.Println(p.Site)
+	fmt.Println(motto)
 }
 ```
